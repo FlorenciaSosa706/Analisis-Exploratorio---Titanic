@@ -1,2 +1,1 @@
-# Analisis-Exploratorio---Titanic
-Análisis exploratorio de datos (EDA) del dataset del Titanic: limpieza de datos, visualizaciones y detección de patrones de supervivencia según clase, edad y género.
+Proyecto de análisis exploratorio de datos (EDA) sobre el famoso dataset del Titanic. Incluye limpieza y tratamiento de valores faltantes, estadística descriptiva, y visualizaciones para identificar qué factores (clase social, edad, género, puerto de embarque) se relacionan con la probabilidad de supervivencia de los pasajeros.
